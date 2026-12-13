@@ -1,3 +1,7 @@
+// Kelp Cathedral entrypoint: hands the finished game in exactly as the kit prescribes —
+// copies game/ and screenshots/ beside this file to the output and writes the dossier the
+// judge reads. The game itself is one offline page (game/index.html): three lure depths,
+// sonar, directional dart fights, harbour contracts, a tackle shop and a species journal.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
